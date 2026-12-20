@@ -2,7 +2,7 @@
 
 I’m a full-stack developer with 6+ years of experience building internal applications, automating healthcare workflows and supporting users. I work with Angular, TypeScript, NestJS, SQL and Python.
 
-[Explore the portfolio](https://jcpds.github.io/) · [Download résumé](https://jcpds.github.io/Julio-Delgado-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/julio-jr-86a06a91/)
+[Explore the portfolio](https://jcpds.github.io/) · [Download résumé](https://jcpds.github.io/Julio-Delgado-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/julio-delgado-86a06a91/)
 
 ## Selected work
 
